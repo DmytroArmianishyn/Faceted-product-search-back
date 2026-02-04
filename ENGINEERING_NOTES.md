@@ -58,7 +58,7 @@ Description: Can try adding more indexes to the link between categories and prod
 
 Description: Thanks to this mechanism, you will be able to see the history of the database architecture, since changes can only be made in the changset files.
 
-## Non-Trivial Edge Case: Empty Filter Lists & Query Plan Caching
+## 3. Non-Trivial Edge Case: Empty Filter Lists & Query Plan Caching
 
 ### The Problem
 
